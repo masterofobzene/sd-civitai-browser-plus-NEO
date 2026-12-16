@@ -1,6 +1,7 @@
 ## Civitai-Browser-plus-NEO 🔴
 An extension to browse and download civitai.red with aria2c integration for faster downloads.
 
+⚠ Attention: [SEE](https://github.com/masterofobzene/sd-civitai-browser-plus-NEO/issues/1#issue-7060872552)
 
 <h1>Features 🚀</h1>
 <h3>Browse all models from CivitAI ${\color{red}RED}$🔴</h3>
